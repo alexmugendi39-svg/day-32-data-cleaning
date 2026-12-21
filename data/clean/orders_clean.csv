@@ -1,0 +1,175 @@
+order_date,order_no,customer,county,product,qty,unit_price,is_return,revenue
+2026-08-15,5016,Customer 5,Nyeri,Cooking Oil 5L,15.0,6100.0,False,91500.0
+2026-08-09,5015,Customer 8,Mombasa,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-08-15,5066,Kiprono Stores,Nakuru,Maize Flour 2kg (bale),10.0,4500.0,False,45000.0
+2026-08-11,5040,Customer 13,Nyeri,Wheat Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-09-09,5166,Customer 3,Eldoret,Maize Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-09-05,5155,Customer 5,Kisumu,Cooking Oil 5L,20.0,6100.0,False,122000.0
+2026-09-07,5097,Customer 19,Nairobi,Wheat Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-08-26,5013,Customer 9,Nairobi,Wheat Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-08-04,5035,Customer 13,Nairobi,Sugar 1kg (bale),5.0,6100.0,False,30500.0
+2026-09-15,5054,Customer 11,Nakuru,Maize Flour 2kg (bale),10.0,4500.0,False,45000.0
+2026-09-05,5116,Kiprono Stores,Nakuru,Maize Flour 2kg (bale),15.0,4500.0,False,67500.0
+2026-08-03,5056,Kiprono Stores,Kericho,Sugar 1kg (bale),15.0,3200.0,False,48000.0
+2026-08-18,5004,Customer 5,Kericho,Maize Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-09-03,5149,Customer 12,Nairobi,Cooking Oil 5L,10.0,6100.0,False,61000.0
+2026-08-16,5081,Customer 16,Nairobi,Wheat Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-09-25,5031,Customer 11,Nairobi,Wheat Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-08-16,5047,Customer 9,Kisumu,Cooking Oil 5L,15.0,4500.0,False,67500.0
+2026-08-07,5126,Customer 28,Mombasa,Wheat Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-09-07,5106,Kiprono Stores,Nakuru,Sugar 1kg (bale),5.0,2800.0,False,14000.0
+2026-08-11,5105,Customer 20,Nakuru,Wheat Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-08-21,5048,Customer 25,Nakuru,Wheat Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-08-11,5011,Customer 15,Mombasa,Cooking Oil 5L,10.0,3200.0,False,32000.0
+2026-09-20,5108,Customer 19,Nakuru,Wheat Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-29,5078,Customer 22,Bungoma,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-09-01,5117,Customer 18,Kisumu,Maize Flour 2kg (bale),20.0,3200.0,False,64000.0
+2026-09-11,5014,Customer 16,Kiambu,Cooking Oil 5L,10.0,2800.0,False,28000.0
+2026-08-14,5042,Mutua Wholesale,Kisumu,Wheat Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-09-07,5029,Customer 18,Kiambu,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-09-13,5019,Customer 29,Nairobi,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-09-15,5082,Customer 23,Kericho,Cooking Oil 5L,10.0,6100.0,False,61000.0
+2026-08-05,5164,Customer 16,Kericho,Sugar 1kg (bale),10.0,2800.0,False,28000.0
+2026-08-27,5154,Customer 27,Nakuru,Cooking Oil 5L,15.0,6100.0,False,91500.0
+2026-09-19,5102,Customer 21,Kisumu,Wheat Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-09-13,5136,Customer 8,Bungoma,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-08-31,5093,Kiprono Stores,Nairobi,Sugar 1kg (bale),20.0,6100.0,False,122000.0
+2026-09-17,5053,Customer 18,Nairobi,Maize Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-09-09,5132,Customer 24,Nakuru,Wheat Flour 2kg (bale),5.0,6100.0,False,30500.0
+2026-08-28,5059,Customer 5,Machakos,Wheat Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-09-30,5073,Customer 22,Kericho,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-08-28,5120,Customer 24,Eldoret,Sugar 1kg (bale),15.0,4500.0,False,67500.0
+2026-09-24,5145,Customer 6,Kiambu,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-09-20,5118,Kiprono Stores,Eldoret,Wheat Flour 2kg (bale),20.0,6100.0,False,122000.0
+2026-08-10,5017,Customer 21,Nairobi,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-25,5005,Customer 4,Nairobi,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-08-06,5130,Customer 8,Mombasa,Wheat Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-08-08,5122,Customer 24,Kisumu,Maize Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-08-27,5091,Customer 14,Kisumu,Sugar 1kg (bale),5.0,2800.0,False,14000.0
+2026-09-30,5058,Customer 29,Nairobi,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-09-04,5094,Customer 24,Nyeri,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-29,5127,Customer 11,Eldoret,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-29,5158,Customer 18,Eldoret,Cooking Oil 5L,10.0,4500.0,False,45000.0
+2026-08-30,5159,Customer 11,Kiambu,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-18,5125,Mutua Wholesale,Nairobi,Wheat Flour 2kg (bale),10.0,4500.0,False,45000.0
+2026-08-12,5084,Customer 26,Kericho,Cooking Oil 5L,10.0,3200.0,False,32000.0
+2026-08-22,5114,Kiprono Stores,Bungoma,Cooking Oil 5L,20.0,2800.0,False,56000.0
+2026-08-27,5039,Customer 16,Kisumu,Cooking Oil 5L,10.0,3200.0,False,32000.0
+2026-08-08,5028,Customer 8,Eldoret,Maize Flour 2kg (bale),20.0,6100.0,False,122000.0
+2026-09-24,5044,Customer 6,Eldoret,Wheat Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-10,5090,Customer 8,Nairobi,Cooking Oil 5L,10.0,4500.0,False,45000.0
+2026-09-21,5033,Customer 14,Kisumu,Maize Flour 2kg (bale),20.0,6100.0,False,122000.0
+2026-08-29,5051,Customer 27,Nakuru,Sugar 1kg (bale),10.0,4500.0,False,45000.0
+2026-08-25,5018,Customer 20,Nairobi,Cooking Oil 5L,20.0,6100.0,False,122000.0
+2026-08-12,5069,Customer 19,Nairobi,Sugar 1kg (bale),15.0,3200.0,False,48000.0
+2026-09-30,5153,Customer 4,Nairobi,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-08-21,5099,Customer 7,Nakuru,Cooking Oil 5L,20.0,3200.0,False,64000.0
+2026-09-23,5012,Customer 25,Kisumu,Wheat Flour 2kg (bale),15.0,4500.0,False,67500.0
+2026-08-15,5124,Customer 12,Kisumu,Maize Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-09-15,5161,Customer 26,Kiambu,Cooking Oil 5L,20.0,3200.0,False,64000.0
+2026-08-28,5167,Customer 4,Kisumu,Wheat Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-08-05,5107,Customer 19,Nyeri,Maize Flour 2kg (bale),10.0,6100.0,False,61000.0
+2026-08-15,5172,Customer 15,Eldoret,Sugar 1kg (bale),10.0,2800.0,False,28000.0
+2026-08-18,5113,Customer 29,Kisumu,Cooking Oil 5L,5.0,4500.0,False,22500.0
+2026-09-14,5119,Customer 8,Kisumu,Sugar 1kg (bale),20.0,4500.0,False,90000.0
+2026-09-24,5165,Customer 11,Nyeri,Cooking Oil 5L,5.0,4500.0,False,22500.0
+2026-08-08,5045,Customer 29,Kisumu,Maize Flour 2kg (bale),20.0,3200.0,False,64000.0
+2026-09-03,5163,Customer 15,Bungoma,Wheat Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-13,5036,Customer 18,Kisumu,Cooking Oil 5L,10.0,3200.0,False,32000.0
+2026-09-12,5148,Customer 28,Eldoret,Cooking Oil 5L,5.0,6100.0,False,30500.0
+2026-09-27,5173,Customer 26,Nakuru,Cooking Oil 5L,5.0,6100.0,False,30500.0
+2026-08-08,5151,Kiprono Stores,Bungoma,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-16,5089,Customer 9,Nairobi,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-08-07,5110,Customer 14,Kericho,Sugar 1kg (bale),20.0,3200.0,False,64000.0
+2026-08-28,5095,Customer 16,Kisumu,Wheat Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-09-24,5160,Customer 25,Nyeri,Cooking Oil 5L,10.0,2800.0,False,28000.0
+2026-09-05,5075,Customer 5,Nyeri,Maize Flour 2kg (bale),15.0,4500.0,False,67500.0
+2026-09-02,5021,Customer 4,Nakuru,Sugar 1kg (bale),10.0,3200.0,False,32000.0
+2026-09-05,5002,Customer 7,Unknown,Cooking Oil 5L,-5.0,2800.0,True,-14000.0
+2026-08-23,5070,Customer 24,Nairobi,Sugar 1kg (bale),20.0,3200.0,False,64000.0
+2026-08-30,5085,Customer 5,Kisumu,Cooking Oil 5L,5.0,3200.0,False,16000.0
+2026-08-04,5138,Customer 6,Mombasa,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-09-16,5006,Customer 15,Nakuru,Wheat Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-09-25,5098,Customer 15,Kericho,Maize Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-08-16,5000,Customer 8,Unknown,Maize Flour 2kg (bale),-5.0,3200.0,True,-16000.0
+2026-09-28,5143,Customer 9,Eldoret,Maize Flour 2kg (bale),20.0,6100.0,False,122000.0
+2026-08-19,5077,Customer 7,Nairobi,Cooking Oil 5L,15.0,6100.0,False,91500.0
+2026-08-15,5065,Customer 7,Nairobi,Cooking Oil 5L,20.0,6100.0,False,122000.0
+2026-08-17,5055,Customer 29,Eldoret,Wheat Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-09-22,5112,Customer 24,Bungoma,Sugar 1kg (bale),20.0,6100.0,False,122000.0
+2026-09-10,5088,Customer 8,Eldoret,Sugar 1kg (bale),20.0,4500.0,False,90000.0
+2026-08-03,5135,Customer 8,Eldoret,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-09-12,5046,Customer 19,Nairobi,Sugar 1kg (bale),20.0,3200.0,False,64000.0
+2026-09-21,5062,Customer 26,Kisumu,Maize Flour 2kg (bale),10.0,2800.0,False,28000.0
+2026-09-02,5074,Customer 10,Nairobi,Cooking Oil 5L,15.0,4500.0,False,67500.0
+2026-08-14,5092,Customer 27,Kericho,Cooking Oil 5L,5.0,6100.0,False,30500.0
+2026-08-17,5147,Customer 11,Nairobi,Wheat Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-09-09,5171,Customer 28,Mombasa,Cooking Oil 5L,5.0,2800.0,False,14000.0
+2026-08-17,5087,Customer 25,Eldoret,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-08-18,5123,Customer 24,Kisumu,Sugar 1kg (bale),20.0,2800.0,False,56000.0
+2026-08-23,5010,Customer 7,Mombasa,Sugar 1kg (bale),15.0,4500.0,False,67500.0
+2026-08-23,5034,Customer 14,Nairobi,Cooking Oil 5L,20.0,3200.0,False,64000.0
+2026-08-14,5032,Customer 18,Nakuru,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-09-05,5152,Customer 14,Nakuru,Wheat Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-08-04,5038,Customer 21,Bungoma,Wheat Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-10,5083,Customer 21,Nyeri,Wheat Flour 2kg (bale),10.0,6100.0,False,61000.0
+2026-08-26,5027,Customer 22,Kisumu,Sugar 1kg (bale),15.0,2800.0,False,42000.0
+2026-08-18,5100,Customer 25,Kiambu,Cooking Oil 5L,20.0,4500.0,False,90000.0
+2026-08-08,5023,Customer 12,Eldoret,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-09-23,5103,Kiprono Stores,Kisumu,Maize Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-09-25,5067,Customer 3,Kiambu,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-08-25,5009,Customer 9,Kisumu,Cooking Oil 5L,5.0,3200.0,False,16000.0
+2026-09-27,5168,Kiprono Stores,Mombasa,Wheat Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-09-12,5104,Customer 4,Mombasa,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-09-06,5170,Customer 22,Kisumu,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-08-12,5111,Customer 24,Mombasa,Sugar 1kg (bale),20.0,6100.0,False,122000.0
+2026-09-20,5064,Customer 23,Nakuru,Wheat Flour 2kg (bale),10.0,2800.0,False,28000.0
+2026-08-19,5041,Customer 14,Nakuru,Cooking Oil 5L,20.0,6100.0,False,122000.0
+2026-08-18,5150,Customer 18,Nairobi,Maize Flour 2kg (bale),10.0,6100.0,False,61000.0
+2026-08-05,5109,Customer 17,Kericho,Sugar 1kg (bale),15.0,4500.0,False,67500.0
+2026-08-15,5080,Customer 26,Kisumu,Maize Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-09-30,5052,Customer 29,Nakuru,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-17,5026,Customer 17,Eldoret,Cooking Oil 5L,10.0,2800.0,False,28000.0
+2026-09-09,5076,Customer 19,Nyeri,Sugar 1kg (bale),10.0,6100.0,False,61000.0
+2026-09-07,5043,Customer 16,Nairobi,Maize Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-09-26,5024,Customer 19,Nairobi,Wheat Flour 2kg (bale),10.0,2800.0,False,28000.0
+2026-09-21,5003,Customer 28,Unknown,Wheat Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-08-23,5169,Customer 12,Nairobi,Cooking Oil 5L,15.0,4500.0,False,67500.0
+2026-08-05,5049,Customer 18,Bungoma,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-29,5131,Customer 15,Kisumu,Sugar 1kg (bale),20.0,6100.0,False,122000.0
+2026-09-15,5030,Customer 21,Nairobi,Wheat Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-08-20,5121,Customer 9,Bungoma,Maize Flour 2kg (bale),15.0,4500.0,False,67500.0
+2026-08-14,5115,Customer 12,Mombasa,Sugar 1kg (bale),20.0,4500.0,False,90000.0
+2026-08-03,5162,Customer 5,Mombasa,Sugar 1kg (bale),20.0,6100.0,False,122000.0
+2026-09-12,5008,Customer 8,Nairobi,Sugar 1kg (bale),5.0,2800.0,False,14000.0
+2026-09-27,5060,Customer 12,Machakos,Maize Flour 2kg (bale),5.0,4500.0,False,22500.0
+2026-08-08,5128,Customer 27,Nakuru,Wheat Flour 2kg (bale),20.0,3200.0,False,64000.0
+2026-08-03,5001,Kiprono Stores,Unknown,Wheat Flour 2kg (bale),-5.0,3200.0,True,-16000.0
+2026-09-17,5057,Customer 15,Nakuru,Cooking Oil 5L,10.0,2800.0,False,28000.0
+2026-09-18,5022,Customer 6,Mombasa,Wheat Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-09-19,5061,Customer 18,Nairobi,Cooking Oil 5L,15.0,2800.0,False,42000.0
+2026-09-17,5063,Customer 11,Nairobi,Cooking Oil 5L,10.0,6100.0,False,61000.0
+2026-09-23,5007,Customer 21,Nairobi,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-08-02,5141,Customer 3,Kiambu,Maize Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-09-23,5086,Customer 18,Bungoma,Cooking Oil 5L,20.0,4500.0,False,90000.0
+2026-09-16,5096,Customer 6,Kiambu,Cooking Oil 5L,20.0,6100.0,False,122000.0
+2026-09-13,5068,Customer 27,Eldoret,Sugar 1kg (bale),20.0,4500.0,False,90000.0
+2026-09-26,5050,Customer 3,Mombasa,Maize Flour 2kg (bale),15.0,4500.0,False,67500.0
+2026-09-18,5142,Customer 25,Nakuru,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-09-22,5157,Kiprono Stores,Kiambu,Sugar 1kg (bale),15.0,6100.0,False,91500.0
+2026-09-25,5156,Customer 3,Eldoret,Sugar 1kg (bale),10.0,2800.0,False,28000.0
+2026-08-30,5139,Customer 23,Bungoma,Sugar 1kg (bale),5.0,4500.0,False,22500.0
+2026-09-12,5146,Customer 13,Eldoret,Wheat Flour 2kg (bale),15.0,6100.0,False,91500.0
+2026-08-02,5101,Customer 24,Nairobi,Wheat Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-28,5020,Customer 6,Nairobi,Cooking Oil 5L,15.0,4500.0,False,67500.0
+2026-09-18,5025,Customer 18,Eldoret,Maize Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-11,5134,Kiprono Stores,Mombasa,Cooking Oil 5L,5.0,2800.0,False,14000.0
+2026-08-25,5071,Customer 29,Eldoret,Maize Flour 2kg (bale),5.0,6100.0,False,30500.0
+2026-09-06,5129,Customer 21,Eldoret,Wheat Flour 2kg (bale),5.0,6100.0,False,30500.0
+2026-08-31,5144,Customer 12,Eldoret,Cooking Oil 5L,5.0,6100.0,False,30500.0
+2026-08-19,5079,Customer 17,Mombasa,Sugar 1kg (bale),5.0,6100.0,False,30500.0
+2026-09-12,5133,Customer 3,Kisumu,Maize Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-09-04,5137,Customer 8,Kericho,Maize Flour 2kg (bale),5.0,2800.0,False,14000.0
+2026-08-01,5072,Customer 17,Nairobi,Maize Flour 2kg (bale),20.0,4500.0,False,90000.0
+2026-08-29,5140,Customer 3,Nakuru,Wheat Flour 2kg (bale),20.0,6100.0,False,122000.0
+2026-08-18,5037,Customer 15,Kericho,Maize Flour 2kg (bale),10.0,2800.0,False,28000.0
