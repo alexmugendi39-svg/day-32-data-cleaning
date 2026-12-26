@@ -25,3 +25,8 @@ Orders: 174 | Customers: 29 | Net revenue: KES 9,294,500
 pip install pandas openpyxl
 python make_practice_data.py
 python clean.py
+
+
+## Week 7 Complete (Day 31-35)
+Day 31 Scoping | Day 32 Cleaning | Day 33 Analysis | Day 34 Report & Deck | Day 35 Delivery
+Final deliverables in delivery_otieno/ folder.

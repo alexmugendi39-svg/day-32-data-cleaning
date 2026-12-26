@@ -31,4 +31,8 @@ So what: Start recovery visits in Eldoret.
 3. charts/3_aug_vs_sep_by_status.png
 
 ## 4. Recommendations
-See recommendations table in Step 2.
+| # | Action | Owner | When | Value at stake |
+|---|---|---|---|---|
+| 1 | Call the 10 at-risk customers, largest first (Customer 7 first), and record the reason each one reduced or stopped | Sales manager | This week | KES 1,733,000 per month |
+| 2 | Visit Eldoret at-risk accounts in person | Eldoret rep | Within 2 weeks | KES 681,500 of August revenue |
+| 3 | Set a weekly check on declining customers so a drop below half is caught in the same month | Director | This quarter | Prevents another KES 1,216,500 drop |
